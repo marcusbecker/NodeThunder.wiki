@@ -32,10 +32,6 @@ ou
 @ThunderEntity(propertyName = "id") // Nome dinâmico, que usará o valor da propriedade id para obter o nome do campo.
 
 
-
-
-
-
 Obs: Você pode anotar um campo para receber o valor do nome do nó: @ThunderField(setPropertyName = true)
 
 
