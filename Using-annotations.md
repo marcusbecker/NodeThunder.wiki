@@ -44,7 +44,7 @@ The output of the code below:
 
 Result in the following structure:
 
-![Image 00](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image00.png)
+![Image 05](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image05.png)
 
 If necessary that the property name of the node is different from the property of the class, the NodeThunder prove the name attribute:
 
