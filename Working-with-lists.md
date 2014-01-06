@@ -72,4 +72,8 @@ The output of the code below:
 
 Result in the following structure:
 
+![Image 00](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image00.png)
+
+Replacing _@ThunderEntity ( **name** = "address")_ by _@ThunderEntity ( **propertyName** = "description")_, the result will be:
+
 ![Image 01](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image01.png)
