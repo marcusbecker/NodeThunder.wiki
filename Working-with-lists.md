@@ -76,4 +76,13 @@ Result in the following structure:
 
 Replacing _@ThunderEntity ( **name** = "address")_ by _@ThunderEntity ( **propertyName** = "description")_, the result will be:
 
+![Image 04](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image04.png)
+
+Use **childPath** to better organize the lists below a node.
+
+Example:
+``@Thunderfield (cascade = true, childpath = "address")``
+
+Result:
+
 ![Image 01](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image01.png)
