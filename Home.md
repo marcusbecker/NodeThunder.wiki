@@ -3,15 +3,14 @@ With NodeThunder is possible parses JCR Nodes for Java objects and Java objects 
 
 Example:
 
-Node nodeClient … //Node from a container that represents a client.
-NodeThunder nt = NodeThunder.create(_session JCR_, _root Node_); 
-Client client = nt.popule(nodeClient, Client.class);
+	Node nodeClient … //Node from a container that represents a client.
+	NodeThunder nt = NodeThunder.create(_session JCR_, _root Node_); 
+	Client client = nt.popule(nodeClient, Client.class);//Retrieve a node
 
 or
 	
-List<Client> list = nt.list(nodeClient, Client.class);
-_Save a node:_
-Node noReturn = nt.save(client);
+	List<Client> list = nt.list(nodeClient, Client.class);
+	Node noReturn = nt.save(client);//Save a node
 
 Simple as that.
 
