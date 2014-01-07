@@ -48,3 +48,7 @@ Example:
 	NodeThunder nt = NodeThunder.create(session, root);
 
 	List<Client> clt = nt.list(Client.class);
+
+To load the lists within the main objects during the parse, set the **lazy** attribute annotation to **false**. To persist, use **true** for **cascate**:
+
+	@Thunderfield (cascade = true, lazy = false)
