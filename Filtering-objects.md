@@ -38,3 +38,16 @@ The framework allows you to declare the type using the **propertyType** property
 	@ThunderEntity(propertyName = "id", propertyType="nthunder:Client")
 
 ![Image 02](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image02.png)
+
+***
+Note: To get the mixins: 	@Thunderfield (setMixinType = true) String [] mixin;
+***
+
+Working with **mixinTypes** facilitates the use of JCR queries.
+To run a JCR query the NodeThunder provides the method **queryList**:
+
+	NodeThunder nt = NodeThunder.create(session);
+	List<Client> clt = nt.queryList(
+	"select * from [nthunder:Client] where ISCHILDNODE('/content/nodethunder/')", Client.class);
+
+When working with **mixinTypes** in a mixed tree, filter objects is done automatically, without generating exceptions conversion.
