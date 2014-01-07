@@ -1,6 +1,17 @@
-# NodeThunder is 
-an annotation-based framework that allows working with JCR Nodes using Java objects.
+NodeThunder is an annotation-based framework that allows working with JCR Nodes using Java objects.
 With NodeThunder is possible parses JCR Nodes for Java objects and Java objects to JCR Nodes easily.
+
+[Using annotations](https://github.com/marcusbecker/NodeThunder/wiki/Using-annotations)
+
+[Working with lists](https://github.com/marcusbecker/NodeThunder/wiki/Working-with-lists)
+
+[Getting Nodes](https://github.com/marcusbecker/NodeThunder/wiki/Getting-Nodes)
+
+[Filtering objects](https://github.com/marcusbecker/NodeThunder/wiki/Filtering-objects)
+
+[Conversions](https://github.com/marcusbecker/NodeThunder/wiki/Conversions)
+
+[Changing behavior of the annotations](https://github.com/marcusbecker/NodeThunder/wiki/Changing-behavior-of-the-annotations)
 
 _(pt-BR)_
 **NodeThunder** é um framework baseado em annotation que permite trabalhar com Nós JCR utilizando objetos Java. 
