@@ -10,6 +10,7 @@ To load a single object, noted as follows:
 	...
 
 Where the node name is the value passed to the id attribute (in this case 1), the major forms are:
+
 Passing the full address of the node:
 
 	Node root = session.getNode("/content/nodethunder/1");
@@ -28,3 +29,22 @@ Using the method **relocate** to reposition the root of tree nodes:
 	NodeThunder nt = NodeThunder.create(session, root);
 	nt.relocate(root.getNode("1"));
 	Client clt = nt.popule(Client.class);
+
+Search using the object name and attribute value of the node:
+
+	Node root = session.getNode("/content/nodethunder");
+	NodeThunder nt = NodeThunder.create(session, root);
+	Client clt = nt.populeByField("id", "1", Client.class);
+
+***
+Note: The **populeByField** method loses in performace to other methods.
+***
+
+Get lists is as easy as loading single objects, just use the **list** method rather than **popule**.
+
+Example:
+
+	Node root = session.getNode("/content/nodethunder");
+	NodeThunder nt = NodeThunder.create(session, root);
+
+	List<Client> clt = nt.list(Client.class);
