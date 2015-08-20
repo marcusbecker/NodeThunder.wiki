@@ -1,10 +1,10 @@
-The NodeThunder offers some nice features for working with lists.
-The first is the cascade:
+The NodeThunder offers some nice features to work with lists.
+The first one is the cascade:
 
 ``@ThunderField(cascade = true)``
 ``private List<Object> list;``
 
-By setting cascade to true, all objects in the list will be saved together with the parent object. To populate the list when loading the main object, use:
+By setting cascade as true, all objects in the list will be saved together with the parent object. To populate the list when loading the main object, use:
 
 ``@ThunderField(lazy = false)``
 
@@ -47,7 +47,7 @@ Note: For lists, the **name property** is ignored.
 
 	}
 
-The output of the code below:
+The code below:
 
 	Session session =... //getSession()
 
@@ -70,7 +70,7 @@ The output of the code below:
 
 	nt.save(clt);
 
-Result in the following structure:
+Will result in the following structure:
 
 ![Image 00](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image00.png)
 
