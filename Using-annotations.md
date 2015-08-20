@@ -29,7 +29,7 @@ To annotate the attribute, just use ``@Thunderfield``
 	//get, set ...
 	}
 
-The output will be:
+The code below:
 
 	Session session =... //getSession()
 
@@ -42,7 +42,7 @@ The output will be:
 	NodeThunder nt = NodeThunder.create(session, root);
 	nt.save(clt);
 
-Resulting the structure as shown below:
+Will result in the following structure:
 
 ![Image 05](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image05.png)
 
