@@ -1,18 +1,18 @@
 ### Configuring a class:
 
-To generate a JCR node in a container, you need a name for this node, in this case, the first annotation class should specify what will be the name of the node, in this case the framework allows you to specify a fixed name and a dynamic name.
+To generate a JCR node in a container it must be named, using a fixed name or a dynamic name. The annotation that defines an entity class as the origin of the JCR node should specify what will it be.
 
 ``@ThunderEntity(name = "**client**") // Fixed name``
 
 or
 
-``@ThunderEntity(propertyName = "**id**") // Dynamic name, which uses the value of the **id** property for the field name.``
+``@ThunderEntity(propertyName = "**id**") // Dynamic name, which uses the value of the **id** property for the attribute name.``
 
 ***
-Note: You can annotate a field to receive the value of the node name: @ Thunderfield (setPropertyName = true)
+Note: You can annotate an attribute to receive the value of the node name: @ Thunderfield (setPropertyName = true)
 ***
 
-To annotate the field, just use ``@Thunderfield``
+To annotate the attribute, just use ``@Thunderfield``
 
 	@ThunderEntity(propertyName = "id")
 	public class Client {
@@ -29,7 +29,7 @@ To annotate the field, just use ``@Thunderfield``
 	//get, set ...
 	}
 
-The output of the code below:
+The output will be:
 
 	Session session =... //getSession()
 
@@ -42,16 +42,16 @@ The output of the code below:
 	NodeThunder nt = NodeThunder.create(session, root);
 	nt.save(clt);
 
-Result in the following structure:
+Resulting the structure as shown below:
 
 ![Image 05](https://raw.github.com/marcusbecker/NodeThunder/master/doc/images/image05.png)
 
-If necessary that the property name of the node is different from the property of the class, the NodeThunder prove the name attribute:
+If the property name of the node needs to be different from the property name of the class, NodeThunder provides it:
 
 ``@ThunderField(name = "code")``
 ``private Integer codigo;``
 
-To obtain the node name, if it is dynamic, use **setPropertyName** passing **true**:
+To obtain the dynamic name of a node use **setPropertyName** passing **true**:
 
 ``@ThunderField(setPropertyName = true)``
 ``private String nodeKey;``
