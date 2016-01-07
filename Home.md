@@ -1,5 +1,5 @@
 NodeThunder is an annotation-based framework that allows working with JCR Nodes using Java objects.
-With it is possible to easily parse JCR Nodes for Java objects and Java objects to JCR Node.
+With NoteThunder it is possible to easily parse JCR Nodes for Java objects and Java objects to JCR Node.
 
 Example:
 
